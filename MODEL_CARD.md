@@ -51,6 +51,8 @@ language:
 
 > **Modalities:** Accepts **text, image, video, and audio** inputs; outputs **text and speech** (does **not** generate images or video; `pipeline_tag: any-to-any` is inherited from upstream `LiquidAI/LFM3-Omni-2B` as Hugging Face Hub's standard omni-modal tag).
 
+> **Code & Reproduction:** Full converter, evaluation suite, unit tests, and experiment archive are available at [`BlivionIaG/lfm3-photon`](https://github.com/BlivionIaG/lfm3-photon).
+
 ## Summary
 
 - **Base weights are 100% untouched:** `model.safetensors` is identical to `LiquidAI/LFM3-Omni-2B` (no fine-tuning, no LoRA adapters, and no weight quantization).
