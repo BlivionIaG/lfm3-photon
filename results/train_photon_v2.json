@@ -1,0 +1,93 @@
+{
+  "config": {
+    "mode": "vektor2_outlier_bvh",
+    "chunk_size_l1": 6,
+    "max_chunk_len": 10,
+    "chunk_size_l2": 4,
+    "use_l2_hierarchy": false,
+    "l2_threshold": 64,
+    "top_k_l2": 16,
+    "top_k_drill": 16,
+    "sink_tokens": 16,
+    "local_window": 256,
+    "flush_stride": 32,
+    "bvh_radius_beta": 0.25,
+    "use_nope_cosine": true,
+    "nope_start_dim": 64,
+    "use_forced_modality_boundaries": true,
+    "outlier_gamma": 2.5,
+    "max_outlier_frac": 0.02,
+    "cla_guided_drill": false,
+    "offload_fine_to_cpu": false,
+    "prefill_mode": "exact_then_compress",
+    "fine_storage": "flat_int4",
+    "drop_fine_archive": false,
+    "use_learned_chunker": true,
+    "use_global_lora": true,
+    "lora_rank": 16,
+    "lora_alpha": 32.0,
+    "salience_outlier_frac": 0.02
+  },
+  "best_val_kl": 0.02299980423413217,
+  "history": [
+    {
+      "step": 0,
+      "val_kl": 0.03385440958663821,
+      "val_top1": 0.9322916666666666
+    },
+    {
+      "step": 50,
+      "loss": 0.20127000659704208,
+      "kl_hist": 0.02530270186252892,
+      "hid_cos": 0.98630191385746,
+      "val_kl": 0.03034172657256325,
+      "val_top1": 0.9505208333333334,
+      "elapsed_s": 737.548404805013
+    },
+    {
+      "step": 100,
+      "loss": 0.18186435755342245,
+      "kl_hist": 0.018406078801490366,
+      "hid_cos": 0.9837207347154617,
+      "val_kl": 0.02299980423413217,
+      "val_top1": 0.9427083333333334,
+      "elapsed_s": 1489.6446181220235
+    },
+    {
+      "step": 150,
+      "loss": 0.1816022340208292,
+      "kl_hist": 0.01497500529512763,
+      "hid_cos": 0.9842725247144699,
+      "val_kl": 0.02449623914435506,
+      "val_top1": 0.9348958333333334,
+      "elapsed_s": 2228.0912731819553
+    },
+    {
+      "step": 200,
+      "loss": 0.1401918437331915,
+      "kl_hist": 0.012135416152887046,
+      "hid_cos": 0.990811213850975,
+      "val_kl": 0.024715893513833482,
+      "val_top1": 0.9348958333333334,
+      "elapsed_s": 2965.5505244939122
+    },
+    {
+      "step": 250,
+      "loss": 0.1603892259299755,
+      "kl_hist": 0.027486682520247996,
+      "hid_cos": 0.9865053296089172,
+      "val_kl": 0.025896922297154863,
+      "val_top1": 0.9427083333333334,
+      "elapsed_s": 3705.42378598894
+    },
+    {
+      "step": 300,
+      "loss": 0.27481396635994315,
+      "kl_hist": 0.014667553594335914,
+      "hid_cos": 0.9814082831144333,
+      "val_kl": 0.0273741918305556,
+      "val_top1": 0.9479166666666666,
+      "elapsed_s": 4443.697947116918
+    }
+  ]
+}

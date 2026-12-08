@@ -1,0 +1,44 @@
+lfm3-photon
+Copyright 2026 BlivionIaG
+
+This repository's original software (src/lfm3_photon/, tests/, packaging,
+and documentation) is licensed under the Apache License, Version 2.0.
+See LICENSE for full terms.
+
+========================================================================
+UPSTREAM MODEL & THIRD-PARTY LICENSES
+========================================================================
+
+1. Liquid AI — LiquidAI/LFM3-Omni-2B
+   Base model weights, tokenizer/processor assets, and upstream Liquid AI
+   modeling/configuration files are NOT included in this repository.
+   When fetched and bundled via lfm3-photon-convert, those upstream files
+   and weights remain governed by Liquid AI, Inc.'s LFM Open License v1.0
+   (LICENSE inside the base LiquidAI/LFM3-Omni-2B checkpoint).
+   Upstream reports:
+   - Liquid AI, "LFM3 Technical Report", arXiv:2612.00514 (2026).
+   - Liquid AI, "Introducing LFM3: Every Modality for Specialized Intelligence"
+     (www.liquid.ai/blog/lfm3, 2026).
+
+========================================================================
+ARCHITECTURAL INSPIRATIONS & PAPERS REFERENCED
+========================================================================
+
+This implementation adapts concepts from the following work without copying
+proprietary code:
+
+2. PHOTON (Fujitsu Limited, RIKEN Center for AIP, Institute of Science Tokyo,
+   Tokai University)
+   - Paper: "PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and
+     Memory-Efficient Language Generation"
+   - Authors: Yuma Ichikawa, Naoya Takagi, Takumi Nakagawa, Yuzi Kanazawa,
+     and Akira Sakai
+   - arXiv:2512.20687
+   - Used for: Multi-resolution chunk hierarchy inspiration (adapted here
+     strictly to runtime KV-cache compression rather than a pretrained
+     latent-trunk model).
+
+3. Vektor2 (chipsterl)
+   - Source: https://github.com/BlivionIaG/chipsterl
+   - Used for: Dynamic NoPE-cosine chunk boundary segmentation and
+     hierarchical KV-cache notes.
